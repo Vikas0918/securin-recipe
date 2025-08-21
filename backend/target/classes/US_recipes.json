@@ -1,0 +1,44 @@
+{
+  "1": {
+    "cuisine": "American",
+    "title": "Classic Apple Pie",
+    "rating": 4.6,
+    "prep_time": 30,
+    "cook_time": 60,
+    "total_time": 90,
+    "description": "A flaky crust with tender apples and warm spices.",
+    "serves": "8",
+    "nutrients": {
+      "calories": 320,
+      "carbohydrateContent": "45g",
+      "cholesterolContent": "30mg",
+      "fiberContent": "3g",
+      "proteinContent": "3g",
+      "saturatedFatContent": "6g",
+      "sodiumContent": "220mg",
+      "sugarContent": "25g",
+      "fatContent": "12g"
+    }
+  },
+  "2": {
+    "cuisine": "Italian",
+    "title": "Spaghetti Aglio e Olio",
+    "rating": 4.8,
+    "prep_time": 10,
+    "cook_time": 15,
+    "total_time": 25,
+    "description": "Garlic, olive oil, chili, and parsley tossed with spaghetti.",
+    "serves": "2",
+    "nutrients": {
+      "calories": 420,
+      "carbohydrateContent": "65g",
+      "cholesterolContent": "0mg",
+      "fiberContent": "3g",
+      "proteinContent": "12g",
+      "saturatedFatContent": "2g",
+      "sodiumContent": "180mg",
+      "sugarContent": "3g",
+      "fatContent": "14g"
+    }
+  }
+}
